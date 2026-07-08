@@ -1,0 +1,10 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  a_using_cellxgenedp: a_using_cellxgenedp.html
+  b_case_studies: b_case_studies.html
+last_built: 2026-07-08T23:07Z
+urls:
+  reference: https://mtmorgan.github.io/cellxgenedp/reference
+  article: https://mtmorgan.github.io/cellxgenedp/articles
